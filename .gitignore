@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.vscode/
+models/*.pkl
+models/*.h5
+outputs/*.csv
+outputs/*.png
+.DS_Store

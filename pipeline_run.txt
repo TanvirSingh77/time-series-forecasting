@@ -1,0 +1,220 @@
+Importing plotly failed. Interactive plots will not work.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1778099232.077354    3404 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1778099249.133027    3404 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-07 01:57:36,863 INFO Starting forecasting pipeline
+2026-05-07 01:57:42,121 INFO Loaded raw dataset rows=8084 states=43 columns=4
+2026-05-07 01:57:42,121 INFO Dataset columns: ['state', 'date', 'sales', 'category']
+2026-05-07 01:57:42,125 INFO Missing values before cleaning: {'state': 0, 'date': 0, 'sales': 0, 'category': 0}
+2026-05-07 01:57:42,125 INFO Duplicate rows before cleaning: 0
+2026-05-07 01:57:42,162 INFO Dropped 0 duplicate state-date rows and sorted data
+2026-05-07 01:57:42,247 INFO State=Alabama cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,305 INFO State=Arizona cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,344 INFO State=Arkansas cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,395 INFO State=California cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,447 INFO State=Colorado cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,498 INFO State=Connecticut cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,541 INFO State=Florida cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,576 INFO State=Georgia cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,641 INFO State=Illinois cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,690 INFO State=Indiana cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,726 INFO State=Iowa cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,768 INFO State=Kansas cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,808 INFO State=Kentucky cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,873 INFO State=Louisiana cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,915 INFO State=Maine cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,962 INFO State=Maryland cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:42,997 INFO State=Massachusetts cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,042 INFO State=Michigan cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,091 INFO State=Minnesota cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,131 INFO State=Mississippi cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,160 INFO State=Missouri cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,193 INFO State=Nebraska cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,241 INFO State=Nevada cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,280 INFO State=New Hampshire cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,346 INFO State=New Mexico cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,413 INFO State=New York cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,458 INFO State=North Carolina cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,494 INFO State=Ohio cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,529 INFO State=Oklahoma cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,580 INFO State=Oregon cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,628 INFO State=Pennsylvania cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,677 INFO State=Rhode Island cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,709 INFO State=South Carolina cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,758 INFO State=South Dakota cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,808 INFO State=Tennessee cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,831 INFO State=Texas cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,876 INFO State=Utah cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,911 INFO State=Vermont cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,946 INFO State=Virginia cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:43,978 INFO State=Washington cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:44,019 INFO State=West Virginia cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:44,063 INFO State=Wisconsin cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:44,108 INFO State=Wyoming cleaned rows=1787 start=2019-01-12 end=2023-12-03
+2026-05-07 01:57:44,192 INFO Completed preprocessing for 43 states
+2026-05-07 01:57:46,111 INFO Feature engineering completed with 75551 rows and 12 columns
+2026-05-07 01:57:46,156 INFO Training models for state Alabama
+2026-05-07 01:58:37,356 INFO ARIMA complete for Alabama
+01:58:39 - cmdstanpy - INFO - Chain [1] start processing
+01:58:40 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 01:58:43,705 INFO Prophet complete for Alabama
+2026-05-07 01:58:43,720 ERROR XGBoost failed for state Alabama: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+I0000 00:00:1778099323.842484    3404 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-05-07 02:01:28,134 INFO LSTM complete for Alabama
+2026-05-07 02:01:28,207 INFO Training models for state Arizona
+2026-05-07 02:01:58,774 INFO ARIMA complete for Arizona
+02:02:00 - cmdstanpy - INFO - Chain [1] start processing
+02:02:01 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:02:03,148 INFO Prophet complete for Arizona
+2026-05-07 02:02:03,157 ERROR XGBoost failed for state Arizona: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:03:49,940 INFO LSTM complete for Arizona
+2026-05-07 02:03:50,024 INFO Training models for state Arkansas
+2026-05-07 02:04:21,010 INFO ARIMA complete for Arkansas
+02:04:22 - cmdstanpy - INFO - Chain [1] start processing
+02:04:24 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:04:25,467 INFO Prophet complete for Arkansas
+2026-05-07 02:04:25,469 ERROR XGBoost failed for state Arkansas: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:06:13,209 INFO LSTM complete for Arkansas
+2026-05-07 02:06:13,279 INFO Training models for state California
+2026-05-07 02:06:41,763 INFO ARIMA complete for California
+02:06:43 - cmdstanpy - INFO - Chain [1] start processing
+02:06:45 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:06:46,336 INFO Prophet complete for California
+2026-05-07 02:06:46,340 ERROR XGBoost failed for state California: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:08:28,954 INFO LSTM complete for California
+2026-05-07 02:08:29,030 INFO Training models for state Colorado
+2026-05-07 02:08:59,543 INFO ARIMA complete for Colorado
+02:09:01 - cmdstanpy - INFO - Chain [1] start processing
+02:09:03 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:09:05,275 INFO Prophet complete for Colorado
+2026-05-07 02:09:05,287 ERROR XGBoost failed for state Colorado: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:10:58,871 INFO LSTM complete for Colorado
+2026-05-07 02:10:58,975 INFO Training models for state Connecticut
+2026-05-07 02:11:31,245 INFO ARIMA complete for Connecticut
+02:11:32 - cmdstanpy - INFO - Chain [1] start processing
+02:11:34 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:11:36,554 INFO Prophet complete for Connecticut
+2026-05-07 02:11:36,557 ERROR XGBoost failed for state Connecticut: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:13:15,724 INFO LSTM complete for Connecticut
+2026-05-07 02:13:15,843 INFO Training models for state Florida
+2026-05-07 02:14:06,635 INFO ARIMA complete for Florida
+02:14:08 - cmdstanpy - INFO - Chain [1] start processing
+02:14:09 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:14:10,918 INFO Prophet complete for Florida
+2026-05-07 02:14:10,927 ERROR XGBoost failed for state Florida: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:17:08,995 INFO LSTM complete for Florida
+2026-05-07 02:17:09,127 INFO Training models for state Georgia
+2026-05-07 02:17:41,788 INFO ARIMA complete for Georgia
+02:17:44 - cmdstanpy - INFO - Chain [1] start processing
+02:17:46 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:17:48,067 INFO Prophet complete for Georgia
+2026-05-07 02:17:48,076 ERROR XGBoost failed for state Georgia: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:20:14,641 INFO LSTM complete for Georgia
+2026-05-07 02:20:14,724 INFO Training models for state Illinois
+2026-05-07 02:20:45,384 INFO ARIMA complete for Illinois
+02:20:46 - cmdstanpy - INFO - Chain [1] start processing
+02:20:48 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:20:49,141 INFO Prophet complete for Illinois
+2026-05-07 02:20:49,147 ERROR XGBoost failed for state Illinois: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:22:37,764 INFO LSTM complete for Illinois
+2026-05-07 02:22:37,853 INFO Training models for state Indiana
+2026-05-07 02:23:03,527 INFO ARIMA complete for Indiana
+02:23:04 - cmdstanpy - INFO - Chain [1] start processing
+02:23:07 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:23:08,261 INFO Prophet complete for Indiana
+2026-05-07 02:23:08,263 ERROR XGBoost failed for state Indiana: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:25:18,839 INFO LSTM complete for Indiana
+2026-05-07 02:25:19,015 INFO Training models for state Iowa
+2026-05-07 02:25:46,305 INFO ARIMA complete for Iowa
+02:25:47 - cmdstanpy - INFO - Chain [1] start processing
+02:25:48 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:25:49,782 INFO Prophet complete for Iowa
+2026-05-07 02:25:49,787 ERROR XGBoost failed for state Iowa: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:28:04,144 INFO LSTM complete for Iowa
+2026-05-07 02:28:04,263 INFO Training models for state Kansas
+2026-05-07 02:28:27,285 INFO ARIMA complete for Kansas
+02:28:28 - cmdstanpy - INFO - Chain [1] start processing
+02:28:29 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:28:30,416 INFO Prophet complete for Kansas
+2026-05-07 02:28:30,420 ERROR XGBoost failed for state Kansas: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:31:28,162 INFO LSTM complete for Kansas
+2026-05-07 02:31:28,284 INFO Training models for state Kentucky
+2026-05-07 02:32:00,209 INFO ARIMA complete for Kentucky
+02:32:01 - cmdstanpy - INFO - Chain [1] start processing
+02:32:03 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:32:04,828 INFO Prophet complete for Kentucky
+2026-05-07 02:32:04,830 ERROR XGBoost failed for state Kentucky: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:34:53,837 INFO LSTM complete for Kentucky
+2026-05-07 02:34:54,128 INFO Training models for state Louisiana
+2026-05-07 02:35:23,924 INFO ARIMA complete for Louisiana
+02:35:25 - cmdstanpy - INFO - Chain [1] start processing
+02:35:27 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:35:29,434 INFO Prophet complete for Louisiana
+2026-05-07 02:35:29,448 ERROR XGBoost failed for state Louisiana: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:38:02,973 INFO LSTM complete for Louisiana
+2026-05-07 02:38:03,269 INFO Training models for state Maine
+2026-05-07 02:38:44,336 INFO ARIMA complete for Maine
+02:38:45 - cmdstanpy - INFO - Chain [1] start processing
+02:38:49 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:38:50,613 INFO Prophet complete for Maine
+2026-05-07 02:38:50,618 ERROR XGBoost failed for state Maine: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:40:44,431 INFO LSTM complete for Maine
+2026-05-07 02:40:44,563 INFO Training models for state Maryland
+2026-05-07 02:41:32,512 INFO ARIMA complete for Maryland
+02:41:34 - cmdstanpy - INFO - Chain [1] start processing
+02:41:35 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:41:37,211 INFO Prophet complete for Maryland
+2026-05-07 02:41:37,288 ERROR XGBoost failed for state Maryland: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:43:20,636 INFO LSTM complete for Maryland
+2026-05-07 02:43:20,775 INFO Training models for state Massachusetts
+2026-05-07 02:44:13,726 INFO ARIMA complete for Massachusetts
+02:44:15 - cmdstanpy - INFO - Chain [1] start processing
+02:44:16 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:44:17,701 INFO Prophet complete for Massachusetts
+2026-05-07 02:44:17,707 ERROR XGBoost failed for state Massachusetts: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
+2026-05-07 02:47:35,143 INFO LSTM complete for Massachusetts
+2026-05-07 02:48:19,580 INFO Training models for state Michigan
+2026-05-07 02:50:23,424 INFO ARIMA complete for Michigan
+02:51:45 - cmdstanpy - INFO - Chain [1] start processing
+02:57:18 - cmdstanpy - INFO - Chain [1] done processing
+2026-05-07 02:58:48,788 INFO Prophet complete for Michigan
+2026-05-07 02:58:51,489 ERROR XGBoost failed for state Michigan: XGBModel.fit() got an unexpected keyword argument 'early_stopping_rounds'
+c:\Users\Deepanshu\OneDrive\Desktop\time_series_forcasting\.venv\Lib\site-packages\keras\src\layers\rnn\rnn.py:199: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(**kwargs)
